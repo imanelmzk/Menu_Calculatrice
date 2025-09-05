@@ -1,0 +1,18 @@
+
+*
+{
+    margin: 15px 15px 15px 15px;
+    border-radius: 15px;
+}
+body
+{
+    margin: auto;
+    top: 0;
+    height: 0;
+    left: auto;
+}
+.teste 
+{
+    margin-top: 200px;
+    margin-left: 50%;
+}
