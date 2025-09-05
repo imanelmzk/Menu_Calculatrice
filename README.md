@@ -8,7 +8,7 @@ Projet d’une calculatrice simple en JavaScript avec une interface utilisateur 
 - Gestion des erreurs (division par zéro, saisie incorrecte…)
 
 ## Aperçu
-![screenshot](img/calc.png)
+![screenshot](img/calc.jpg)
 
 ## Objectif d’apprentissage
 - Manipulation du DOM avec JavaScript
